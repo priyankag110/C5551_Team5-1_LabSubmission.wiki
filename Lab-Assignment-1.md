@@ -125,5 +125,79 @@ $scope.login = function(loginForm){
 
 ```
 
-Local storage setItem() adds key and value to local storage,
+Local storage setItem() adds key and value to local storage for User mail and password , and getItem(user) will retrieve this details and make necessary verification to display result to the user.
+
+* ## Requirement 2:
+
+## Home Page:
+
+Home page should display the user name and contain the logout button.
+
+We have used Knowledge Graph API and Watson speech to text API for Home Page:
+
+```
+$scope.kgsearch = function(ingrName) {
+
+            //alert('Enter Valid name' + ingrName);
+
+            var myurl = 'https://kgsearch.googleapis.com/v1/entities:search?query= ' + ingrName + ' &key=AIzaSyDGSTmdGK_Bj2a-BWUPPdxHYygtc6b6f4g&limit=2&indent=True'
+            $http.get(myurl).success(function (data) {
+                console.log(data);
+                $scope.kgraphRecords = data.itemListElement;
+
+                let text = ingrName + " is found.";
+                let nutritionURL = "https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=a81fb1d3-99e1-4ccb-8b70-e7d507df4f28&password=HMMSX5seHVdC&text=" + text;
+                let audio = new Audio(nutritionURL);
+                audio.play();
+
+```
+
+
+By using Google Knowledge Graph API, we can search any entity and respective searches are displayed on page along with text to speech conversion as shown above:
+
+![](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/images/HomePage.PNG)
+
+Knowledge Graph API will get the result and will be displayed on home page as shown below:
+
+![](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/images/KnowledgeGraphapi.PNG)
+
+Audio.play function will convert the image search text in speech as "Image you are looking for is found"
+
+```
+<div ng-repeat="data in kgraphRecords" style="margin:0 auto;">
+        <span ng-if="data.result.image.contentUrl">
+          <div class="card" style="width: 250px;margin-left:10px;">
+            <img class="card-img-top" style="height:300px;width: 250px;" src={{data.result.image.contentUrl}} alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-title">{{data.result.name}}</h5>
+              <p class="card-text">{{data.result.description}}</p>
+            </div>
+          </div>
+        </span>
+    </div>
+
+```
+
+The ng-repeat directive repeats a set of pictures given number of times. 
+
+
+* ## Requirement 3:
+
+**About Page:**  Briefly describe your project idea in the about page.
+
+
+**Contact Page:** Display your teams contact information. 
+
+
+Both pages are simple HTML pages with some CSS styling to display information as shown below:
+
+![About Us Page](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/images/aboutus.PNG)
+
+![Contact Us page:](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/images/contactus.PNG)
+
+
+* ## Requirement 4:
+
+JS Lint Code Quality Check
+
 
