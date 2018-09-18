@@ -200,4 +200,59 @@ Both pages are simple HTML pages with some CSS styling to display information as
 
 JS Lint Code Quality Check
 
+![Quality Check](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/images/JSlint.PNG)
+
+
+* ## Requirement 5:
+
+In ZenHub issues for above tasks are created and assigned them to team members.Story points estimates,Milestone and epic creation is done in Zenhub.
+
+Following are reports generated via zenhub:
+
+* ### Velocity Tracking:
+
+![Velocity Tracking](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/images/Velocity%20Tracking.PNG)
+
+* ### Burndown Report:
+
+**Iteration 1:**
+
+![](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/images/BurndownReport1.PNG)
+
+**Iteration 2:**
+
+![](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/images/BurndownReport2.PNG)
+
+**Iteration 3:**
+
+![](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/images/BurndownReport3.PNG)
+
+* ## Requirement 6:
+
+Following are screenshot of basic validation on Login Screen:
+
+![](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/images/Invalid%20Login.PNG)
+
+* ## Requirement 7:
+
+Draw the class diagram for school library system
+
+![Class Diagram](https://github.com/priyankag110/C5551_Team5-1_LabSubmission/blob/master/Lab1/Documentation/Class%20Diagram.jpg)
+
+
+* ### Video Link:
+[Video](https://youtu.be/hfoDs40QdxM)
+
+* ### References:
+
+  OAuth for Gmail and Facebook: [Angular OAuth](https://youtu.be/JrYxIvLmRgQ)
+
+  Concepts used in ICP-2 and ICP-3 ( A lot of help from Nutritionix API to implement Knowledge Graph API in similar manner)
+
+ [Angular JS tutorials](https://www.w3schools.com/angular/)
+
+
+  
+
+
 
